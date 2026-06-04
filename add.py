@@ -1,15 +1,13 @@
-int n1 = int(input("Enter a number: "))
-int n2 = int(input("Enter another number: "))
-int choice = int(input("Enter 1 for addition or 2 for subtraction: "))
+n1 = int(input("Enter a number: "))
+n2 = int(input("Enter another number: "))
+choice = int(input("Enter 1 for addition or 2 for subtraction: "))
 
 def add(a, b):
     return a + b
-result = add(n1, n2)
 
 
 def subtract(a, b):
     return a - b
-result = subtract(n1, n2)
 
 
 if choice == 1:
